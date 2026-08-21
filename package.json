@@ -1,0 +1,9 @@
+{
+  "name": "foodexpress-cart",
+  "version": "1.0.0",
+  "description": "FoodExpress cart utility functions",
+  "main": "src/cart/cartUtils.js",
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 1"
+  }
+}
